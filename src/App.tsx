@@ -1,3 +1,4 @@
+import {SummaryField,FaqAuthor} from './components/UpgradeSections';
 import React, { useState } from 'react';
 import {
   Compass,
@@ -91,7 +92,7 @@ export default function App() {
             亞馬遜國家山岳協會
           </a>
         </div>
-      </header>
+      </header><SummaryField />
 
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-slate-800 bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 pt-10 pb-14 px-4 sm:px-6 lg:px-8 w-full min-w-0">
@@ -1054,7 +1055,7 @@ export default function App() {
         </article>
       </main>
 
-      {/* 3. 頁尾（Footer）：只留品牌，整塊是 <a href="https://amazon-hike.com/"> */}
+      <FaqAuthor />{/* 3. 頁尾（Footer）：只留品牌，整塊是 <a href="https://amazon-hike.com/"> */}
       {/* 4. 連結規則：站內連結，不加 rel="nofollow"，不用 target="_blank"，文字為「亞馬遜國家山岳協會」 */}
       <footer className="border-t border-slate-800 bg-slate-950 py-8 px-4 text-center w-full min-w-0">
         <a
